@@ -34,20 +34,7 @@ Production-ready **RAG API** for answering questions about PDFs, with semantic s
 - Distributed ingestion on **Celery + Redis**, with auto-retry and rate limiting
 - **Next.js** frontend that tracks document processing in real time
 
-🌐 [Live App](https://project-7pe5b.vercel.app/) · 📘 [API Docs](https://document-intelligence-api.onrender.com/docs) · 🎥 [Demo Video](https://www.loom.com/share/8380ed4d4ef548418343beb349c47717) · 💻 [Repo](https://github.com/Anishbh06/document-intelligence-api)
-
----
-
-### ⚙️ Distributed Task & Notification Engine
-Runs long-running jobs asynchronously and streams **real-time progress over WebSockets**.
-
-**Stack:** FastAPI · Celery · Redis · PostgreSQL (asyncpg) · JWT · Alembic · Docker · Render
-
-- Tasks are queued in **Redis** and run by **Celery** workers, and progress streams live to the client
-- JWT-secured endpoints for registration, task creation and progress tracking
-- Dockerised, with a test suite and automated deployment to **Render**
-
-📘 [API Docs](https://task-engine-api.onrender.com/docs) · 🎥 [Demo Video](https://www.loom.com/share/58f4c1919a654f1c941e7e94dcc2ded9) · 💻 [Repo](https://github.com/Anishbh06/distributed-task-notification-engine)
+🌐 [Live App](https://project-7pe5b.vercel.app/) · 📘 [API Docs](https://live-demos-1usa.onrender.com/documents/docs) · 🎥 [Demo Video](https://www.loom.com/share/8380ed4d4ef548418343beb349c47717) · 💻 [Repo](https://github.com/Anishbh06/document-intelligence-api)
 
 ---
 
@@ -96,7 +83,7 @@ Built a responsive travel blog with full CRUD, using HTML/CSS/JS and MongoDB
 
 | Area | Tools |
 |---|---|
-| **Backend** | Python, FastAPI, Django, Flask, C# / .NET, REST, WebSockets, JWT / OAuth2 |
+| **Backend** | Python, FastAPI, Django, Flask, C# / .NET, REST, JWT / OAuth2 |
 | **Data** | PostgreSQL, pgvector, SQL Server, MySQL, SQLite, MongoDB, Redis, Pandas |
 | **Async & AI** | Celery, asyncpg, Google Gemini, RAG / embeddings |
 | **DevOps** | Docker, Alembic, Render, Vercel, Streamlit Cloud, GitHub Actions |
