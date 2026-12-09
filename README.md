@@ -33,7 +33,7 @@ Production-ready **RAG API** for answering questions about PDFs, with semantic s
 - Distributed ingestion on **Celery + Redis**, with auto-retry and rate limiting
 - **Next.js** frontend that tracks document processing in real time
 
-🌐 [Live App](https://project-7pe5b.vercel.app/) · 📘 [API Docs](https://live-demos-1usa.onrender.com/documents/docs) · 🎥 [Demo Video](https://www.loom.com/share/8380ed4d4ef548418343beb349c47717) · 💻 [Repo](https://github.com/Anishbh06/document-intelligence-api)
+🌐 [Live Demo](https://live-demos-1usa.onrender.com/documents-app/) · 📘 [API Docs](https://live-demos-1usa.onrender.com/documents/docs) · 🎥 [Demo Video](https://www.loom.com/share/8380ed4d4ef548418343beb349c47717) · 💻 [Repo](https://github.com/Anishbh06/document-intelligence-api)
 
 ---
 
