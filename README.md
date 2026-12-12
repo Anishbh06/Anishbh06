@@ -13,11 +13,12 @@
 
 ## 🙋 About Me
 
-- 💼 **2 years of production experience** as a Junior Software Engineer at IRCA, working on an enterprise club & hospitality platform
+- 💼 **2 years of production experience** on a club ERP and point-of-sale platform used by **~40 clubs across India**
+- 🚀 Took **3-4 clubs live end to end**, including clubs with **12,000-13,000 members** and **1,000+ bills on a busy weekend**; still their single point of contact
+- ✅ Shipped **90+ changes LOCAL → UAT → LIVE**, including LIVE data migrations with **0 mismatches**
 - 🐍 I build Python backends with **FastAPI, PostgreSQL, Celery, Redis and Docker**
 - 🤖 I work with LLM apps: **RAG, pgvector and Google Gemini**
-- 🎯 **Open to Python / FastAPI backend roles** in Bengaluru
-- 📍 Bengaluru, India
+- 🎯 **Open to Python / FastAPI backend roles** in Bengaluru or remote
 
 ---
 
@@ -61,12 +62,13 @@ Data-cleaning pipeline and an interactive **Streamlit** dashboard for a boutique
 ## 💼 Experience
 
 **Junior Software Engineer: IRCA (Integrated Risk Control Applications)** · *Nov 2024 – Present · Bengaluru*  
-Enterprise club & hospitality management platform: **C# / .NET, SQL Server, ASP.NET**
+Club ERP & point-of-sale platform used by ~40 clubs across India: **C# / .NET, SQL Server, ASP.NET**
 
+- Took **3-4 clubs live end to end** (requirements, build, data and ledger import, go-live, support), including clubs with **12,000-13,000 members** and **1,000+ bills on a busy weekend**; single point of contact for club staff
+- Shipped **90+ changes LOCAL → UAT → LIVE**; LIVE data migrations with backup and rollback, **0 mismatches on 1,800+ rows**
 - Migrated master data across **~52 tables** (banquets, accounts, sports modules) between production databases
 - Write and fix **SQL Server stored procedures** for GST billing, vendor payment allocation and banquet reporting
 - Built a **Service Order tax-selection** feature end to end, from UI through the business layer to the database
-- Fixed booking-status persistence in Table Reservation and refund classification in the cancellation flow
 - Maintain **RDLC financial reports** and third-party API integrations
 
 **Full Stack Web Developer Intern: Varcons Technologies** · *Aug – Sep 2023*  
