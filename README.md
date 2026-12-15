@@ -38,24 +38,20 @@ Production-ready **RAG API** for answering questions about PDFs, with semantic s
 
 ---
 
-### 🏨 Fernhill Stays: Hotel Performance Dashboard
-Data-cleaning pipeline and an interactive **Streamlit** dashboard for a boutique hotel group. It compares properties, booking channels, cancellations and property health scores.
+### ⚙️ Distributed Task & Notification Engine
+**FastAPI · Celery · Redis · PostgreSQL · WebSockets**: runs long jobs asynchronously with real-time progress updates
 
-**Stack:** Python · Pandas · Streamlit
-
-📊 [Live Dashboard](https://fernhill-stays-dashboard-yrnwtdbmxdykhk5wlthrkm.streamlit.app/) · 🎥 [Demo Video](https://www.loom.com/share/7789cdeec3db46bbb255b63d2f3b4bbd) · 💻 [Repo](https://github.com/Anishbh06/fernhill-stays-dashboard)
-
----
+📘 [API Docs](https://live-demos-1usa.onrender.com/tasks/docs) · 💻 [Repo](https://github.com/Anishbh06/distributed-task-notification-engine)
 
 ### 🧑‍🤝‍🧑 Social Media Backend
 **FastAPI · PostgreSQL · SQLAlchemy · Docker**: JWT auth with role-protected routes, per-user ownership checks, pagination and filtering
 
-📘 [API Docs](https://fastapi-social-backend-ivjy.onrender.com/docs) · 💻 [Repo](https://github.com/Anishbh06/fastapi-social-backend)
+🌐 [Live Demo](https://live-demos-1usa.onrender.com/social-app/) · 📘 [API Docs](https://live-demos-1usa.onrender.com/social/docs) · 💻 [Repo](https://github.com/Anishbh06/fastapi-social-backend)
 
 ### 💰 Expense Tracker
 **Django · MySQL/SQLite · Chart.js**: authentication, recurring expenses, and monthly income-vs-expense charts
 
-🌐 [Live App](https://anishbh06.pythonanywhere.com/) · 💻 [Repo](https://github.com/Anishbh06/Expense-Tracker)
+💻 [Repo](https://github.com/Anishbh06/Expense-Tracker)
 
 ---
 
